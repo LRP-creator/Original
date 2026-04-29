@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="85" fill="#0a0a0f"/>
+  <rect x="41" y="41" width="430" height="430" rx="64" fill="#12121a" stroke="#e8b86d" stroke-width="15"/>
+  <text x="50%" y="56%" text-anchor="middle" dominant-baseline="middle" font-size="230" font-family="serif">🎬</text>
+  <text x="50%" y="84%" text-anchor="middle" dominant-baseline="middle" font-size="61" font-family="sans-serif" fill="#e8b86d" font-weight="bold">CINELOG</text>
+</svg>
